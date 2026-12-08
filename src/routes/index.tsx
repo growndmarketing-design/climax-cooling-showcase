@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { WhatsAppFloat } from "../components/whatsapp-float";
 import hero from "../assets/hero.jpg";
 import tecnico from "../assets/tecnico.jpg";
 import sInstalacao from "../assets/s-instalacao.jpg";
@@ -170,12 +171,14 @@ function Index() {
         </div>
       </section>
 
-      <footer className="bg-primary py-10 text-sm text-primary-foreground/70">
+      <footer className="bg-primary py-10 pb-28 text-sm text-primary-foreground/70">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 md:flex-row">
           <span className="font-display text-lg text-primary-foreground">Climax<span className="text-ice">°</span> Refrigeração e Climatização</span>
           <span>Atendemos Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí · SC</span>
         </div>
       </footer>
+
+      <WhatsAppFloat />
     </div>
   );
 }
