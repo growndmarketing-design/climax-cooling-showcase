@@ -34,6 +34,7 @@
   --font-sans: "Inter", system-ui, sans-serif;
   --color-sand: var(--sand);
   --color-ice: var(--ice);
+  --color-brand-red: var(--brand-red);
   --color-whatsapp: var(--whatsapp);
   --color-whatsapp-foreground: var(--whatsapp-foreground);
   --radius-sm: calc(var(--radius) - 4px);
@@ -80,22 +81,23 @@
 
 :root {
   --radius: 0.25rem;
-  --background: oklch(0.975 0.008 85);
-  --foreground: oklch(0.22 0.04 245);
+  --background: oklch(0.98 0.004 240);
+  --foreground: oklch(0.2 0.01 250);
   --card: oklch(0.99 0.004 85);
   --card-foreground: oklch(0.22 0.04 245);
   --popover: oklch(0.99 0.004 85);
   --popover-foreground: oklch(0.22 0.04 245);
-  --primary: oklch(0.27 0.06 245);
-  --primary-foreground: oklch(0.97 0.01 85);
-  --secondary: oklch(0.93 0.02 85);
+  --primary: oklch(0.15 0.008 250);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.94 0.015 235);
   --secondary-foreground: oklch(0.22 0.04 245);
   --muted: oklch(0.94 0.012 85);
   --muted-foreground: oklch(0.48 0.03 245);
   --accent: oklch(0.82 0.1 205);
   --accent-foreground: oklch(0.22 0.04 245);
-  --sand: oklch(0.9 0.035 80);
-  --ice: oklch(0.82 0.1 205);
+  --sand: oklch(0.93 0.028 230);
+  --ice: oklch(0.78 0.14 225);
+  --brand-red: oklch(0.62 0.24 27);
   --whatsapp: oklch(0.72 0.19 150);
   --whatsapp-foreground: oklch(0.99 0 0);
   --destructive: oklch(0.577 0.245 27.325);

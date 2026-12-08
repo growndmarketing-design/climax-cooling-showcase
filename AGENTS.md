@@ -31,6 +31,11 @@ use the editor.
 
 ## Linting
 
+## Brand assets
+
+- Use the client-supplied logo unchanged via its CDN pointer and derive the public favicon from it to keep branding consistent.
+- Keep the opening technician photo high priority; on mobile, reserve a separate photo area above the text so the subject stays visible.
+
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
 Run it after changing code and fix each finding in the code: do not disable a
 rule, add an ignore or add a cast. Fix type errors first.

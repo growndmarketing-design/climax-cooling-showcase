@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { WhatsAppFloat } from "../components/whatsapp-float";
-import hero from "../assets/hero.jpg";
+import hero from "../assets/climax-tecnico-abertura.jpg.asset.json";
+import logo from "../assets/climax-logo.png.asset.json";
 import tecnico from "../assets/tecnico.jpg";
 import sInstalacao from "../assets/s-instalacao.jpg";
 import sManutencao from "../assets/s-manutencao.jpg";
@@ -49,10 +50,11 @@ const works = [
 function Index() {
   return (
     <div id="top" className="bg-background text-foreground">
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-primary-foreground/10 bg-primary/90 shadow-lg backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 text-primary-foreground">
-          <a href="#top" className="font-display text-2xl tracking-tight">
-            Climax<span className="text-ice">°</span>
+      <header className="fixed inset-x-0 top-0 z-50 border-b-2 border-brand-red bg-primary/95 shadow-lg backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-2 text-primary-foreground">
+          <a href="#top" aria-label="Climax — início" className="flex shrink-0 items-center gap-3">
+            <img src={logo.url} alt="Climax Refrigeração e Climatização" width={80} height={80} className="size-16 object-contain md:size-20" />
+            <span className="hidden text-xs italic text-primary-foreground/80 lg:block">Bons ventos nos levam até você</span>
           </a>
           <nav className="hidden gap-10 text-base font-medium md:flex">
             <a href="#servicos" className="opacity-90 transition hover:text-ice hover:opacity-100">Serviços</a>
@@ -66,10 +68,10 @@ function Index() {
       </header>
 
       {/* Abertura */}
-      <section className="relative flex min-h-[92vh] scroll-mt-20 items-end overflow-hidden bg-primary">
-        <img src={hero} alt="Sala de casa de praia climatizada com vista para o mar" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-linear-to-t from-primary via-primary/40 to-primary/10" />
-        <div className="relative mx-auto w-full max-w-7xl px-6 pb-16 text-primary-foreground">
+      <section className="relative flex min-h-[820px] scroll-mt-20 items-end overflow-hidden bg-primary md:min-h-[92vh]">
+        <img src={hero.url} alt="Técnico realizando manutenção em ar-condicionado" width={1792} height={1008} fetchPriority="high" className="absolute inset-x-0 top-20 h-[380px] w-full object-cover object-[75%_center] md:top-0 md:h-full" />
+        <div className="absolute inset-x-0 top-20 h-[380px] bg-linear-to-t from-primary via-transparent to-transparent md:inset-0 md:h-full md:from-primary md:via-primary/40 md:to-primary/10" />
+        <div className="relative mx-auto w-full max-w-7xl px-6 pb-12 pt-[450px] text-primary-foreground md:pb-16 md:pt-40">
           <p className="mb-6 text-xs uppercase tracking-[0.3em] text-ice">Refrigeração & Climatização · Bombinhas – SC</p>
           <h1 className="max-w-4xl font-display text-5xl font-light leading-[1.02] md:text-8xl">
             O clima do litoral, <em className="text-ice">na medida</em> do seu espaço.
@@ -171,9 +173,9 @@ function Index() {
         </div>
       </section>
 
-      <footer className="bg-primary py-10 pb-28 text-sm text-primary-foreground/70">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 md:flex-row">
-          <span className="font-display text-lg text-primary-foreground">Climax<span className="text-ice">°</span> Refrigeração e Climatização</span>
+      <footer className="border-t-2 border-brand-red bg-primary py-10 pb-28 text-sm text-primary-foreground/70">
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 md:flex-row md:items-center">
+          <img src={logo.url} alt="Logo Climax Refrigeração e Climatização" width={112} height={112} loading="lazy" className="size-28 object-contain" />
           <span>Atendemos Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí · SC</span>
         </div>
       </footer>
