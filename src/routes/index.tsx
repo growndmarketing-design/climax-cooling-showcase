@@ -1,23 +1,170 @@
 import { createFileRoute } from "@tanstack/react-router";
+import hero from "../assets/hero.jpg";
+import tecnico from "../assets/tecnico.jpg";
+import sInstalacao from "../assets/s-instalacao.jpg";
+import sManutencao from "../assets/s-manutencao.jpg";
+import sRefrig from "../assets/s-refrig.jpg";
+import sPmoc from "../assets/s-pmoc.jpg";
+import p1 from "../assets/p1.jpg";
+import p2 from "../assets/p2.jpg";
+import p3 from "../assets/p3.jpg";
+import p4 from "../assets/p4.jpg";
+import p5 from "../assets/p5.jpg";
+import p6 from "../assets/p6.jpg";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+// Placeholder até o cliente informar o número real.
+const WHATSAPP = "5547999999999";
+const waLink = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá! Gostaria de um orçamento com a Climax.")}`;
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Climax Refrigeração e Climatização | Bombinhas - SC" },
+      { name: "description", content: "Instalação, manutenção e projetos de ar-condicionado e refrigeração comercial em Bombinhas e região." },
+      { property: "og:title", content: "Climax Refrigeração e Climatização" },
+      { property: "og:description", content: "Clima perfeito para casas, pousadas e comércios em Bombinhas." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
+const services = [
+  { n: "01", title: "Instalação de ar-condicionado", text: "Split, multi-split, cassete e piso-teto, com acabamento limpo e tubulação discreta.", img: sInstalacao },
+  { n: "02", title: "Manutenção e higienização", text: "Limpeza completa, preventiva e corretiva — ar puro e menos consumo de energia.", img: sManutencao },
+  { n: "03", title: "Refrigeração comercial", text: "Câmaras frias, balcões e expositores para restaurantes, mercados e pousadas.", img: sRefrig },
+  { n: "04", title: "Projetos e PMOC", text: "Dimensionamento de sistemas e plano de manutenção para empresas.", img: sPmoc },
+];
+
+const works = [
+  { img: p1, label: "Suíte · Residência em Mariscal", cls: "md:col-span-2 md:row-span-2" },
+  { img: p2, label: "Restaurante · Centro", cls: "md:row-span-2" },
+  { img: p3, label: "Tubulação embutida", cls: "" },
+  { img: p4, label: "Pousada · Bombas", cls: "md:row-span-2" },
+  { img: p5, label: "Duto em forro ripado", cls: "" },
+  { img: p6, label: "Escritório · Porto Belo", cls: "md:col-span-2" },
+];
+
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div id="top" className="bg-background text-foreground">
+      <header className="absolute inset-x-0 top-0 z-20">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 text-primary-foreground">
+          <a href="#top" className="font-display text-2xl tracking-tight">
+            Climax<span className="text-ice">°</span>
+          </a>
+          <nav className="hidden gap-8 text-sm md:flex">
+            <a href="#servicos" className="opacity-80 hover:opacity-100">Serviços</a>
+            <a href="#portfolio" className="opacity-80 hover:opacity-100">Portfólio</a>
+            <a href="#contato" className="opacity-80 hover:opacity-100">Contato</a>
+          </nav>
+          <a href={waLink} target="_blank" rel="noreferrer" className="rounded-full border border-primary-foreground/40 px-5 py-2 text-sm hover:bg-primary-foreground hover:text-primary">
+            Orçamento
+          </a>
+        </div>
+      </header>
+
+      {/* Abertura */}
+      <section className="relative flex min-h-[92vh] items-end overflow-hidden bg-primary">
+        <img src={hero} alt="Sala de casa de praia climatizada com vista para o mar" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-linear-to-t from-primary via-primary/40 to-primary/10" />
+        <div className="relative mx-auto w-full max-w-7xl px-6 pb-16 text-primary-foreground">
+          <p className="mb-6 text-xs uppercase tracking-[0.3em] text-ice">Refrigeração & Climatização · Bombinhas – SC</p>
+          <h1 className="max-w-4xl font-display text-5xl font-light leading-[1.02] md:text-8xl">
+            O clima do litoral, <em className="text-ice">na medida</em> do seu espaço.
+          </h1>
+          <div className="mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <p className="max-w-md text-primary-foreground/80">
+              Instalação, manutenção e projetos para casas, pousadas e comércios — feito com cuidado, do primeiro contato ao último ajuste.
+            </p>
+            <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-3 rounded-full bg-ice px-7 py-4 text-sm font-medium text-accent-foreground transition hover:bg-primary-foreground">
+              Solicitar orçamento grátis →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Sobre */}
+      <section className="mx-auto grid max-w-7xl gap-12 px-6 py-24 md:grid-cols-2 md:items-center md:py-32">
+        <img src={tecnico} alt="Técnico da Climax instalando condensadora" loading="lazy" className="aspect-[4/5] w-full rounded-sm object-cover" />
+        <div>
+          <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Quem somos</p>
+          <h2 className="mt-4 font-display text-4xl font-light leading-tight md:text-5xl">
+            Maresia, calor e umidade pedem um cuidado <em>diferente</em>.
+          </h2>
+          <p className="mt-6 text-muted-foreground">
+            A Climax conhece o clima de Bombinhas. Escolhemos equipamentos e materiais que resistem à maresia, e entregamos instalações limpas, silenciosas e duráveis — com atendimento rápido, inclusive na alta temporada.
+          </p>
+          <dl className="mt-10 grid grid-cols-3 gap-6 border-t pt-8">
+            {[["+1.500", "equipamentos instalados"], ["24h", "retorno no orçamento"], ["100%", "atendimento local"]].map(([v, l]) => (
+              <div key={l}>
+                <dt className="font-display text-3xl">{v}</dt>
+                <dd className="mt-1 text-xs text-muted-foreground">{l}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      {/* Serviços */}
+      <section id="servicos" className="bg-primary py-24 text-primary-foreground md:py-32">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <h2 className="max-w-xl font-display text-4xl font-light md:text-6xl">Serviços</h2>
+            <p className="max-w-sm text-primary-foreground/70">Do apartamento à câmara fria, uma equipe para cada temperatura.</p>
+          </div>
+          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {services.map((s) => (
+              <article key={s.n} className="group">
+                <div className="overflow-hidden rounded-sm">
+                  <img src={s.img} alt={s.title} loading="lazy" className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-105" />
+                </div>
+                <p className="mt-5 text-xs text-ice">{s.n}</p>
+                <h3 className="mt-1 font-display text-2xl">{s.title}</h3>
+                <p className="mt-2 text-sm text-primary-foreground/70">{s.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Portfólio */}
+      <section id="portfolio" className="mx-auto max-w-7xl px-6 py-24 md:py-32">
+        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <h2 className="font-display text-4xl font-light md:text-6xl">Portfólio</h2>
+          <p className="max-w-sm text-muted-foreground">Alguns projetos entregues em Bombinhas, Porto Belo e Itapema.</p>
+        </div>
+        <div className="mt-16 grid auto-rows-[220px] grid-cols-1 gap-4 md:grid-cols-4">
+          {works.map((w) => (
+            <figure key={w.label} className={`group relative overflow-hidden rounded-sm ${w.cls}`}>
+              <img src={w.img} alt={w.label} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+              <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-primary/80 to-transparent p-4 text-sm text-primary-foreground">
+                {w.label}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      {/* Contato */}
+      <section id="contato" className="bg-sand">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 px-6 py-24 md:flex-row md:items-center md:justify-between">
+          <h2 className="max-w-2xl font-display text-4xl font-light leading-tight md:text-6xl">
+            Vamos deixar seu ambiente <em>no ponto certo</em>?
+          </h2>
+          <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit rounded-full bg-primary px-8 py-4 text-sm font-medium text-primary-foreground hover:bg-primary/90">
+            Chamar no WhatsApp →
+          </a>
+        </div>
+      </section>
+
+      <footer className="bg-primary py-10 text-sm text-primary-foreground/70">
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 md:flex-row">
+          <span className="font-display text-lg text-primary-foreground">Climax<span className="text-ice">°</span> Refrigeração e Climatização</span>
+          <span>Bombinhas · Santa Catarina</span>
+        </div>
+      </footer>
     </div>
   );
 }
