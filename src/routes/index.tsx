@@ -19,9 +19,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Climax Refrigeração e Climatização | Bombinhas - SC" },
-      { name: "description", content: "Instalação, manutenção e projetos de ar-condicionado e refrigeração comercial em Bombinhas e região." },
+      { name: "description", content: "Instalação, manutenção e projetos de ar-condicionado e refrigeração comercial em Bombinhas, Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí." },
       { property: "og:title", content: "Climax Refrigeração e Climatização" },
-      { property: "og:description", content: "Clima perfeito para casas, pousadas e comércios em Bombinhas." },
+      { property: "og:description", content: "Clima perfeito para casas, pousadas e comércios na Costa Esmeralda, Balneário Camboriú e Vale do Itajaí." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -93,7 +93,7 @@ function Index() {
             Maresia, calor e umidade pedem um cuidado <em>diferente</em>.
           </h2>
           <p className="mt-6 text-muted-foreground">
-            A Climax conhece o clima de Bombinhas. Escolhemos equipamentos e materiais que resistem à maresia, e entregamos instalações limpas, silenciosas e duráveis — com atendimento rápido, inclusive na alta temporada.
+            A Climax conhece o clima do litoral catarinense. Escolhemos equipamentos e materiais que resistem à maresia, e entregamos instalações limpas, silenciosas e duráveis — com atendimento rápido, inclusive na alta temporada.
           </p>
           <dl className="mt-10 grid grid-cols-3 gap-6 border-t pt-8">
             {[["+1.500", "equipamentos instalados"], ["24h", "retorno no orçamento"], ["100%", "atendimento local"]].map(([v, l]) => (
@@ -103,6 +103,18 @@ function Index() {
               </div>
             ))}
           </dl>
+        </div>
+      </section>
+
+      {/* Região */}
+      <section className="border-y bg-secondary">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-10 md:flex-row md:items-center md:justify-between">
+          <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Onde atendemos</p>
+          <ul className="flex flex-wrap gap-x-8 gap-y-2 font-display text-xl md:text-2xl">
+            {["Costa Esmeralda", "Itapema", "Balneário Camboriú", "Vale do Itajaí"].map((r) => (
+              <li key={r}>{r}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -132,7 +144,7 @@ function Index() {
       <section id="portfolio" className="mx-auto max-w-7xl px-6 py-24 md:py-32">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <h2 className="font-display text-4xl font-light md:text-6xl">Portfólio</h2>
-          <p className="max-w-sm text-muted-foreground">Alguns projetos entregues em Bombinhas, Porto Belo e Itapema.</p>
+          <p className="max-w-sm text-muted-foreground">Alguns projetos entregues na Costa Esmeralda, Itapema e Balneário Camboriú.</p>
         </div>
         <div className="mt-16 grid auto-rows-[220px] grid-cols-1 gap-4 md:grid-cols-4">
           {works.map((w) => (
@@ -161,7 +173,7 @@ function Index() {
       <footer className="bg-primary py-10 text-sm text-primary-foreground/70">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 md:flex-row">
           <span className="font-display text-lg text-primary-foreground">Climax<span className="text-ice">°</span> Refrigeração e Climatização</span>
-          <span>Bombinhas · Santa Catarina</span>
+          <span>Atendemos Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí · SC</span>
         </div>
       </footer>
     </div>
