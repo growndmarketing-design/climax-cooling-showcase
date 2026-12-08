@@ -12,8 +12,7 @@ import p4 from "../assets/p4.jpg";
 import p5 from "../assets/p5.jpg";
 import p6 from "../assets/p6.jpg";
 
-// Placeholder até o cliente informar o número real.
-const WHATSAPP = "5547999999999";
+const WHATSAPP = "5547999154583";
 const waLink = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá! Gostaria de um orçamento com a Climax.")}`;
 
 export const Route = createFileRoute("/")({
