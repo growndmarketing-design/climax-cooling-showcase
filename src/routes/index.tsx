@@ -3,7 +3,6 @@ import hero from "../assets/hero.jpg";
 import tecnico from "../assets/tecnico.jpg";
 import sInstalacao from "../assets/s-instalacao.jpg";
 import sManutencao from "../assets/s-manutencao.jpg";
-import sRefrig from "../assets/s-refrig.jpg";
 import sPmoc from "../assets/s-pmoc.jpg";
 import p1 from "../assets/p1.jpg";
 import p2 from "../assets/p2.jpg";
@@ -19,7 +18,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Climax Refrigeração e Climatização | Bombinhas - SC" },
-      { name: "description", content: "Instalação, manutenção e projetos de ar-condicionado e refrigeração comercial em Bombinhas, Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí." },
+      { name: "description", content: "Instalação, manutenção e projetos de ar-condicionado em Bombinhas, Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí." },
       { property: "og:title", content: "Climax Refrigeração e Climatização" },
       { property: "og:description", content: "Clima perfeito para casas, pousadas e comércios na Costa Esmeralda, Balneário Camboriú e Vale do Itajaí." },
       { property: "og:type", content: "website" },
@@ -32,8 +31,7 @@ export const Route = createFileRoute("/")({
 const services = [
   { n: "01", title: "Instalação de ar-condicionado", text: "Split, multi-split, cassete e piso-teto, com acabamento limpo e tubulação discreta.", img: sInstalacao },
   { n: "02", title: "Manutenção e higienização", text: "Limpeza completa, preventiva e corretiva — ar puro e menos consumo de energia.", img: sManutencao },
-  { n: "03", title: "Refrigeração comercial", text: "Câmaras frias, balcões e expositores para restaurantes, mercados e pousadas.", img: sRefrig },
-  { n: "04", title: "Projetos e PMOC", text: "Dimensionamento de sistemas e plano de manutenção para empresas.", img: sPmoc },
+  { n: "03", title: "Projetos e PMOC", text: "Dimensionamento de sistemas e plano de manutenção para empresas.", img: sPmoc },
 ];
 
 const works = [
@@ -123,9 +121,9 @@ function Index() {
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <h2 className="max-w-xl font-display text-4xl font-light md:text-6xl">Serviços</h2>
-            <p className="max-w-sm text-primary-foreground/70">Do apartamento à câmara fria, uma equipe para cada temperatura.</p>
+            <p className="max-w-sm text-primary-foreground/70">Da casa de praia ao escritório, o conforto certo para cada ambiente.</p>
           </div>
-          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s) => (
               <article key={s.n} className="group">
                 <div className="overflow-hidden rounded-sm">
