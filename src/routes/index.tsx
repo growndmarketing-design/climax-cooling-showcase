@@ -7,12 +7,6 @@ import sInstalacao from "../assets/s-instalacao.jpg";
 import sManutencao from "../assets/s-manutencao.jpg";
 import sPmoc from "../assets/s-pmoc.jpg";
 import sVenda from "../assets/s-venda.jpg";
-import p1 from "../assets/p1.jpg";
-import p2 from "../assets/p2.jpg";
-import p3 from "../assets/p3.jpg";
-import p4 from "../assets/p4.jpg";
-import p5 from "../assets/p5.jpg";
-import p6 from "../assets/p6.jpg";
 
 const WHATSAPP = "5547999154583";
 const waLink = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá! Gostaria de um orçamento com a Climax.")}`;
@@ -38,15 +32,6 @@ const services = [
   { n: "04", title: "Projetos e PMOC", text: "Dimensionamento de sistemas e plano de manutenção para empresas.", img: sPmoc },
 ];
 
-const works = [
-  { img: p1, label: "Suíte · Residência em Mariscal", cls: "md:col-span-2 md:row-span-2" },
-  { img: p2, label: "Restaurante · Centro", cls: "md:row-span-2" },
-  { img: p3, label: "Tubulação embutida", cls: "" },
-  { img: p4, label: "Pousada · Bombas", cls: "md:row-span-2" },
-  { img: p5, label: "Duto em forro ripado", cls: "" },
-  { img: p6, label: "Escritório · Porto Belo", cls: "md:col-span-2" },
-];
-
 function Index() {
   return (
     <div id="top" className="bg-background text-foreground">
@@ -58,7 +43,7 @@ function Index() {
           </a>
           <nav className="hidden gap-10 text-base font-medium md:flex">
             <a href="#servicos" className="opacity-90 transition hover:text-ice hover:opacity-100">Serviços</a>
-            <a href="#portfolio" className="opacity-90 transition hover:text-ice hover:opacity-100">Portfólio</a>
+            <a href="#avaliacoes" className="opacity-90 transition hover:text-ice hover:opacity-100">Avaliações</a>
             <a href="#contato" className="opacity-90 transition hover:text-ice hover:opacity-100">Contato</a>
           </nav>
           <a href={waLink} target="_blank" rel="noreferrer" className="rounded-full bg-whatsapp px-5 py-2.5 text-sm font-semibold text-whatsapp-foreground transition hover:brightness-110">
@@ -143,21 +128,15 @@ function Index() {
         </div>
       </section>
 
-      {/* Portfólio */}
-      <section id="portfolio" className="mx-auto max-w-7xl px-6 py-24 md:py-32">
+      {/* Avaliações */}
+      <section id="avaliacoes" aria-labelledby="avaliacoes-titulo" className="mx-auto max-w-7xl px-6 py-24 md:py-32">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-          <h2 className="font-display text-4xl font-light md:text-6xl">Portfólio</h2>
-          <p className="max-w-sm text-muted-foreground">Alguns projetos entregues na Costa Esmeralda, Itapema e Balneário Camboriú.</p>
+          <h2 id="avaliacoes-titulo" className="font-display text-4xl font-light md:text-6xl">Avaliações</h2>
+          <p className="max-w-sm text-muted-foreground">A experiência de quem confia na Climax.</p>
         </div>
-        <div className="mt-16 grid auto-rows-[220px] grid-cols-1 gap-4 md:grid-cols-4">
-          {works.map((w) => (
-            <figure key={w.label} className={`group relative overflow-hidden rounded-sm ${w.cls}`}>
-              <img src={w.img} alt={w.label} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-primary/80 to-transparent p-4 text-sm text-primary-foreground">
-                {w.label}
-              </figcaption>
-            </figure>
-          ))}
+        <div className="mt-12 rounded-2xl border bg-card px-6 py-10 text-center shadow-xs md:px-12">
+          <p className="font-display text-2xl">Cada atendimento conta uma história.</p>
+          <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground">Em breve, você poderá conferir aqui as avaliações dos nossos clientes.</p>
         </div>
       </section>
 
