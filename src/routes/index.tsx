@@ -74,7 +74,7 @@ function Index() {
         <div className="relative mx-auto w-full max-w-7xl px-6 pb-12 pt-[450px] text-primary-foreground md:pb-16 md:pt-40">
           <p className="mb-6 text-xs uppercase tracking-[0.3em] text-ice">Refrigeração & Climatização · Bombinhas – SC</p>
           <h1 className="max-w-4xl font-display text-5xl font-light leading-[1.02] md:text-8xl">
-            O clima do litoral, <em className="text-ice">na medida</em> do seu espaço.
+            Conserto de ar-condicionado em <em className="text-ice">Bombinhas e região!</em>
           </h1>
           <div className="mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <p className="max-w-md text-primary-foreground/80">
