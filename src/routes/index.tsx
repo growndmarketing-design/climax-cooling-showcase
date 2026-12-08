@@ -4,6 +4,7 @@ import tecnico from "../assets/tecnico.jpg";
 import sInstalacao from "../assets/s-instalacao.jpg";
 import sManutencao from "../assets/s-manutencao.jpg";
 import sPmoc from "../assets/s-pmoc.jpg";
+import sVenda from "../assets/s-venda.jpg";
 import p1 from "../assets/p1.jpg";
 import p2 from "../assets/p2.jpg";
 import p3 from "../assets/p3.jpg";
@@ -31,7 +32,8 @@ export const Route = createFileRoute("/")({
 const services = [
   { n: "01", title: "Instalação de ar-condicionado", text: "Split, multi-split, cassete e piso-teto, com acabamento limpo e tubulação discreta.", img: sInstalacao },
   { n: "02", title: "Manutenção e higienização", text: "Limpeza completa, preventiva e corretiva — ar puro e menos consumo de energia.", img: sManutencao },
-  { n: "03", title: "Projetos e PMOC", text: "Dimensionamento de sistemas e plano de manutenção para empresas.", img: sPmoc },
+  { n: "03", title: "Venda de aparelhos", text: "Ar-condicionado das melhores marcas com orientação para escolher a potência certa e instalação inclusa.", img: sVenda },
+  { n: "04", title: "Projetos e PMOC", text: "Dimensionamento de sistemas e plano de manutenção para empresas.", img: sPmoc },
 ];
 
 const works = [
@@ -123,7 +125,7 @@ function Index() {
             <h2 className="max-w-xl font-display text-4xl font-light md:text-6xl">Serviços</h2>
             <p className="max-w-sm text-primary-foreground/70">Da casa de praia ao escritório, o conforto certo para cada ambiente.</p>
           </div>
-          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s) => (
               <article key={s.n} className="group">
                 <div className="overflow-hidden rounded-sm">
