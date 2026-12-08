@@ -46,24 +46,24 @@ const works = [
 function Index() {
   return (
     <div id="top" className="bg-background text-foreground">
-      <header className="absolute inset-x-0 top-0 z-20">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 text-primary-foreground">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-primary-foreground/10 bg-primary/90 shadow-lg backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 text-primary-foreground">
           <a href="#top" className="font-display text-2xl tracking-tight">
             Climax<span className="text-ice">°</span>
           </a>
-          <nav className="hidden gap-8 text-sm md:flex">
-            <a href="#servicos" className="opacity-80 hover:opacity-100">Serviços</a>
-            <a href="#portfolio" className="opacity-80 hover:opacity-100">Portfólio</a>
-            <a href="#contato" className="opacity-80 hover:opacity-100">Contato</a>
+          <nav className="hidden gap-10 text-base font-medium md:flex">
+            <a href="#servicos" className="opacity-90 transition hover:text-ice hover:opacity-100">Serviços</a>
+            <a href="#portfolio" className="opacity-90 transition hover:text-ice hover:opacity-100">Portfólio</a>
+            <a href="#contato" className="opacity-90 transition hover:text-ice hover:opacity-100">Contato</a>
           </nav>
-          <a href={waLink} target="_blank" rel="noreferrer" className="rounded-full border border-primary-foreground/40 px-5 py-2 text-sm hover:bg-primary-foreground hover:text-primary">
+          <a href={waLink} target="_blank" rel="noreferrer" className="rounded-full bg-whatsapp px-5 py-2.5 text-sm font-semibold text-whatsapp-foreground transition hover:brightness-110">
             Orçamento
           </a>
         </div>
       </header>
 
       {/* Abertura */}
-      <section className="relative flex min-h-[92vh] items-end overflow-hidden bg-primary">
+      <section className="relative flex min-h-[92vh] scroll-mt-20 items-end overflow-hidden bg-primary">
         <img src={hero} alt="Sala de casa de praia climatizada com vista para o mar" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-linear-to-t from-primary via-primary/40 to-primary/10" />
         <div className="relative mx-auto w-full max-w-7xl px-6 pb-16 text-primary-foreground">
@@ -75,7 +75,7 @@ function Index() {
             <p className="max-w-md text-primary-foreground/80">
               Instalação, manutenção e projetos para casas, pousadas e comércios — feito com cuidado, do primeiro contato ao último ajuste.
             </p>
-            <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-3 rounded-full bg-ice px-7 py-4 text-sm font-medium text-accent-foreground transition hover:bg-primary-foreground">
+            <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-3 rounded-full bg-whatsapp px-7 py-4 text-sm font-semibold text-whatsapp-foreground shadow-lg transition hover:brightness-110">
               Solicitar orçamento grátis →
             </a>
           </div>
@@ -162,7 +162,7 @@ function Index() {
           <h2 className="max-w-2xl font-display text-4xl font-light leading-tight md:text-6xl">
             Vamos deixar seu ambiente <em>no ponto certo</em>?
           </h2>
-          <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit rounded-full bg-primary px-8 py-4 text-sm font-medium text-primary-foreground hover:bg-primary/90">
+          <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit rounded-full bg-whatsapp px-8 py-4 text-sm font-semibold text-whatsapp-foreground transition hover:brightness-110">
             Chamar no WhatsApp →
           </a>
         </div>
