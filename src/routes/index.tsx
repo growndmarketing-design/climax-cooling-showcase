@@ -109,7 +109,7 @@ function Page() {
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-10 md:flex-row md:items-center md:justify-between">
           <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Onde atendemos</p>
           <ul className="flex flex-wrap gap-x-8 gap-y-2 font-display text-xl md:text-2xl">
-            {["Costa Esmeralda", "Itapema", "Balneário Camboriú", "Vale do Itajaí"].map((r) => (
+            {["Bombinhas", "Ipanema", "Meia Praia", "Porto Belo", "Balneário Camboriú"].map((r) => (
               <li key={r}>{r}</li>
             ))}
           </ul>
@@ -177,7 +177,7 @@ function Page() {
       <footer className="border-t-2 border-brand-red bg-primary py-10 pb-28 text-sm text-primary-foreground/70">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 md:flex-row md:items-center">
           <img src={logo.url} alt="Logo Climax Refrigeração e Climatização" width={112} height={112} loading="lazy" className="size-28 object-contain" />
-          <span>Atendemos Costa Esmeralda, Itapema, Balneário Camboriú e Vale do Itajaí · SC</span>
+          <span>Atendemos Bombinhas, Ipanema, Meia Praia, Porto Belo e Balneário Camboriú · SC</span>
         </div>
       </footer>
 
