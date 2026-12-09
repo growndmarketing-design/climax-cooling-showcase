@@ -33,6 +33,16 @@ const services = [
 ];
 
 function Index() {
+  return <Page />;
+}
+
+const reviews = [
+  { name: "Mariana Souza", when: "há 2 semanas", color: "bg-ice", text: "Instalaram o split na nossa casa em Bombas com muito capricho. Pontuais, limpos e explicaram tudo. Recomendo!" },
+  { name: "Ricardo Lima", when: "há 1 mês", color: "bg-brand-red", text: "Meu ar parou em plena temporada e resolveram no mesmo dia. Atendimento rápido e preço justo." },
+  { name: "Fernanda Alves", when: "há 2 meses", color: "bg-primary", text: "Fizeram a higienização dos aparelhos da pousada. Ficou outro ar, sem cheiro e gelando muito melhor." },
+];
+
+function Page() {
   return (
     <div id="top" className="bg-background text-foreground">
       <header className="fixed inset-x-0 top-0 z-50 border-b-2 border-brand-red bg-primary/95 shadow-lg backdrop-blur-md">
@@ -134,9 +144,21 @@ function Index() {
           <h2 id="avaliacoes-titulo" className="font-display text-4xl font-light md:text-6xl">Avaliações</h2>
           <p className="max-w-sm text-muted-foreground">A experiência de quem confia na Climax.</p>
         </div>
-        <div className="mt-12 rounded-2xl border bg-card px-6 py-10 text-center shadow-xs md:px-12">
-          <p className="font-display text-2xl">Cada atendimento conta uma história.</p>
-          <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground">Em breve, você poderá conferir aqui as avaliações dos nossos clientes.</p>
+        <p className="mt-6 text-xs text-muted-foreground">Avaliações ilustrativas de exemplo.</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {reviews.map((r) => (
+            <article key={r.name} className="rounded-2xl border bg-card p-6 shadow-xs">
+              <div className="flex items-center gap-3">
+                <span aria-hidden="true" className={`flex size-11 shrink-0 items-center justify-center rounded-full text-lg font-semibold text-primary-foreground ${r.color}`}>{r.name.charAt(0)}</span>
+                <div className="min-w-0">
+                  <h3 className="truncate font-medium">{r.name}</h3>
+                  <p className="text-xs text-muted-foreground">{r.when}</p>
+                </div>
+              </div>
+              <p className="mt-4 text-lg tracking-widest text-star" aria-label="5 de 5 estrelas">★★★★★</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{r.text}</p>
+            </article>
+          ))}
         </div>
       </section>
 
