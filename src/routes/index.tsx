@@ -166,7 +166,7 @@ function Page() {
       <section id="contato" className="bg-sand">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 px-6 py-24 md:flex-row md:items-center md:justify-between">
           <h2 className="max-w-2xl font-display text-4xl font-light leading-tight md:text-6xl">
-            Vamos deixar seu ambiente <em>no ponto certo</em>?
+            Vamos deixar seu ambiente <em>no clima certo</em>?
           </h2>
           <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit rounded-full bg-whatsapp px-8 py-4 text-sm font-semibold text-whatsapp-foreground transition hover:brightness-110">
             Chamar no WhatsApp →
