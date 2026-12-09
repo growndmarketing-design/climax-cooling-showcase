@@ -63,16 +63,16 @@ function Page() {
       </header>
 
       {/* Abertura */}
-      <section className="relative flex min-h-[820px] scroll-mt-20 items-end overflow-hidden bg-primary md:min-h-[92vh]">
-        <img src={hero.url} alt="Técnico realizando manutenção em ar-condicionado" width={1792} height={1008} fetchPriority="high" className="absolute inset-x-0 top-20 h-[380px] w-full object-cover object-[75%_center] md:top-0 md:h-full" />
-        <div className="absolute inset-x-0 top-20 h-[380px] bg-linear-to-t from-primary via-transparent to-transparent md:inset-0 md:h-full md:from-primary md:via-primary/40 md:to-primary/10" />
-        <div className="relative mx-auto w-full max-w-7xl px-6 pb-12 pt-[450px] text-primary-foreground md:pb-16 md:pt-40">
-          <p className="mb-6 text-xs uppercase tracking-[0.3em] text-ice">Refrigeração & Climatização · Bombinhas – SC</p>
-          <h1 className="max-w-4xl font-display text-5xl font-light leading-[1.02] md:text-8xl">
+      <section className="relative flex min-h-[540px] scroll-mt-20 items-end overflow-hidden bg-primary sm:min-h-[620px] md:min-h-[92vh]">
+        <img src={hero.url} alt="Técnico realizando manutenção em ar-condicionado" width={1792} height={1008} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[75%_center]" />
+        <div className="absolute inset-0 bg-linear-to-t from-primary via-primary/70 to-primary/25 md:from-primary md:via-primary/40 md:to-primary/10" />
+        <div className="relative mx-auto w-full max-w-7xl px-6 pb-10 pt-28 text-primary-foreground md:pb-16 md:pt-40">
+          <p className="mb-4 text-[10px] uppercase tracking-[0.3em] text-ice sm:text-xs">Refrigeração & Climatização · Bombinhas – SC</p>
+          <h1 className="max-w-4xl font-display text-4xl font-light leading-[1.05] sm:text-5xl md:text-8xl">
             Conserto de ar-condicionado em <em className="text-ice">Bombinhas e região!</em>
           </h1>
-          <div className="mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <p className="max-w-md text-primary-foreground/80">
+          <div className="mt-6 flex flex-col gap-5 sm:mt-10 md:flex-row md:items-end md:justify-between">
+            <p className="max-w-md text-sm text-primary-foreground/80 md:text-base">
               Instalação, manutenção e projetos para casas, pousadas e comércios — feito com cuidado, do primeiro contato ao último ajuste.
             </p>
             <a href={waLink} target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-3 rounded-full bg-whatsapp px-7 py-4 text-sm font-semibold text-whatsapp-foreground shadow-lg transition hover:brightness-110">
